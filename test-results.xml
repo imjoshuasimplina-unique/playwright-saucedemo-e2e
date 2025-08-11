@@ -1,0 +1,38 @@
+<testsuites id="" name="" tests="15" failures="0" skipped="0" errors="0" time="21.185208">
+<testsuite name="smoke/01-login-smoke.spec.ts" timestamp="2025-08-10T12:08:19.434Z" hostname="chromium" tests="5" failures="0" skipped="0" time="16.866" errors="0">
+<testcase name="Smoke Tests - Login › 01 - Valid login with standard user" classname="smoke/01-login-smoke.spec.ts" time="4.379">
+</testcase>
+<testcase name="Smoke Tests - Login › 02 - Invalid login with incorrect credentials" classname="smoke/01-login-smoke.spec.ts" time="3.089">
+</testcase>
+<testcase name="Smoke Tests - Login › 03 - Login page loads correctly" classname="smoke/01-login-smoke.spec.ts" time="2.827">
+</testcase>
+<testcase name="Smoke Tests - Login › 04 - Locked user cannot login" classname="smoke/01-login-smoke.spec.ts" time="3.5">
+</testcase>
+<testcase name="Smoke Tests - Login › 05 - Empty credentials validation" classname="smoke/01-login-smoke.spec.ts" time="3.071">
+</testcase>
+</testsuite>
+<testsuite name="smoke/01-login-smoke.spec.ts" timestamp="2025-08-10T12:08:19.434Z" hostname="firefox" tests="5" failures="0" skipped="0" time="24.497" errors="0">
+<testcase name="Smoke Tests - Login › 01 - Valid login with standard user" classname="smoke/01-login-smoke.spec.ts" time="5.003">
+</testcase>
+<testcase name="Smoke Tests - Login › 02 - Invalid login with incorrect credentials" classname="smoke/01-login-smoke.spec.ts" time="3.56">
+</testcase>
+<testcase name="Smoke Tests - Login › 03 - Login page loads correctly" classname="smoke/01-login-smoke.spec.ts" time="5.81">
+</testcase>
+<testcase name="Smoke Tests - Login › 04 - Locked user cannot login" classname="smoke/01-login-smoke.spec.ts" time="5.016">
+</testcase>
+<testcase name="Smoke Tests - Login › 05 - Empty credentials validation" classname="smoke/01-login-smoke.spec.ts" time="5.108">
+</testcase>
+</testsuite>
+<testsuite name="smoke/01-login-smoke.spec.ts" timestamp="2025-08-10T12:08:19.434Z" hostname="webkit" tests="5" failures="0" skipped="0" time="11.571" errors="0">
+<testcase name="Smoke Tests - Login › 01 - Valid login with standard user" classname="smoke/01-login-smoke.spec.ts" time="4.525">
+</testcase>
+<testcase name="Smoke Tests - Login › 02 - Invalid login with incorrect credentials" classname="smoke/01-login-smoke.spec.ts" time="2.785">
+</testcase>
+<testcase name="Smoke Tests - Login › 03 - Login page loads correctly" classname="smoke/01-login-smoke.spec.ts" time="1.269">
+</testcase>
+<testcase name="Smoke Tests - Login › 04 - Locked user cannot login" classname="smoke/01-login-smoke.spec.ts" time="1.489">
+</testcase>
+<testcase name="Smoke Tests - Login › 05 - Empty credentials validation" classname="smoke/01-login-smoke.spec.ts" time="1.503">
+</testcase>
+</testsuite>
+</testsuites>
